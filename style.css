@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #c57ab5;
+    background-color: #612351;
+    line-height: 1.6;
+}
+
+.header-principal {
+    background-color: #9352a0;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-principal a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand .logo {
+    height: 100px;
+    width: auto;
+    display: block;
+}
+
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e1e4e8;
+    flex: 1; 
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #eef2f7;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+.grupo-servicios {
+    display: flex;
+    gap: 20px;
+}
+
+.tarjeta-servicio {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 1px;
+    border-radius: 6px;
+    flex: 1; 
+    text-align: center;
+}
+
+.barra-lateral {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: #25071f;
+    padding: 15px;
+    border: 1px solid #000000;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 10px;
+    background-color: #1d0615;
+    color: white;
+    margin-top: auto; 
+}
+
+
+@media (max-width: 768px) {
+    
+    .header-principal {
+        flex-direction: column; 
+        text-align: center;
+        gap: 15px;
+    }
+
+    
+    .brand .logo {
+        height: 45px;
+    }
+
+    .nav-principal ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contenedor-principal {
+        margin: 10px; 
+        padding: 10px;
+    }
+
+    .grupo-servicios {
+        flex-direction: column;
+    }
+
+    .tarjeta-servicio {
+        flex: none; 
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
